@@ -10,7 +10,7 @@ terraform {
 
   backend "s3" {
     bucket       = "tf-state-751880655318-eu-north-1-an"
-    key          = "dev/terraform.tfstate"
+    key          = "platform/terraform.tfstate"
     region       = "eu-north-1"
     use_lockfile = true
   }
